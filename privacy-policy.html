@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Avi</title>
+  <meta name="description" content="Privacy Policy for Avi (com.projectzero.avi) — local-only Android VPN and proxy client powered by Xray-core.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f9;
+      --text: #141417;
+      --muted: #5a5a66;
+      --border: #e5e5eb;
+      --accent: #e81343;
+      --accent-soft: rgba(232, 19, 67, 0.1);
+      --code-bg: #efeff4;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0e11;
+        --surface: #17171c;
+        --text: #f2f2f5;
+        --muted: #a0a0b0;
+        --border: #272730;
+        --accent: #fb3b65;
+        --accent-soft: rgba(251, 59, 101, 0.14);
+        --code-bg: #22222b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand svg {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+
+    .brand-meta {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin: 20px 0 32px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .meta-card strong {
+      color: var(--text);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 32px 0 12px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .lang-section {
+      display: none;
+    }
+
+    .lang-section.active {
+      display: block;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./">
+        <svg viewBox="0 0 1293 626" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Avi logo">
+          <path d="M1136 625V123C1136 55 1187 1 1256 1H1293V533C1293 586 1253 625 1200 625H1136Z" fill="url(#g0)"/>
+          <path d="M1136 376C1232 344 1284 273 1293 177V533C1293 586 1253 625 1200 625H1136V376Z" fill="url(#g1)"/>
+          <path d="M460 1H538C587 1 622 31 642 77L784 423L925 96C951 35 992 0 1053 0H1128L870 567C850 607 822 626 785 626C747 626 721 605 704 569L460 1Z" fill="url(#g2)"/>
+          <path d="M784 423L925 96C951 35 992 0 1053 0H1128L1048 176C947 205 867 284 784 423Z" fill="url(#g3)"/>
+          <path d="M674 500C721 487 757 462 784 423C867 284 947 205 1048 176L870 567C850 607 822 626 785 626C747 626 721 605 704 569L674 500Z" fill="url(#g4)"/>
+          <path d="M0 625L260 54C276 19 308 0 344 0C380 0 409 20 427 54L677 625H606C561 625 529 602 510 564L478 501H250L300 389H429L346 196L191 537C165 594 116 625 58 625H0Z" fill="url(#g5)"/>
+          <path d="M398 316C430 293 470 271 515 258L677 625H606C561 625 529 602 510 564L478 501H250L300 389H429L398 316Z" fill="url(#g6)"/>
+          <path d="M478 501C525 509 574 514 625 507L677 625H606C561 625 529 602 510 564L478 501Z" fill="url(#g7)"/>
+          <defs>
+            <linearGradient id="g0" x1="-194" y1="1" x2="-194" y2="386" gradientUnits="userSpaceOnUse"><stop stop-color="#FB3B65"/><stop offset="0.55" stop-color="#FA3E67"/><stop offset="1" stop-color="#F52956"/></linearGradient>
+            <linearGradient id="g1" x1="-194" y1="176" x2="-194" y2="626" gradientUnits="userSpaceOnUse"><stop stop-color="#E01043"/><stop offset="0.55" stop-color="#D90A3B"/><stop offset="1" stop-color="#C5012C"/></linearGradient>
+            <linearGradient id="g2" x1="506" y1="1" x2="826" y2="626" gradientUnits="userSpaceOnUse"><stop stop-color="#E81343"/><stop offset="0.7" stop-color="#E51242"/><stop offset="1" stop-color="#D90A3B"/></linearGradient>
+            <linearGradient id="g3" x1="-194" y1="1" x2="-194" y2="386" gradientUnits="userSpaceOnUse"><stop stop-color="#FB3B65"/><stop offset="0.55" stop-color="#FA3E67"/><stop offset="1" stop-color="#F52956"/></linearGradient>
+            <linearGradient id="g4" x1="-194" y1="176" x2="-194" y2="626" gradientUnits="userSpaceOnUse"><stop stop-color="#E01043"/><stop offset="0.55" stop-color="#D90A3B"/><stop offset="1" stop-color="#C5012C"/></linearGradient>
+            <linearGradient id="g5" x1="326" y1="1" x2="326" y2="626" gradientUnits="userSpaceOnUse"><stop stop-color="#FC476F"/><stop offset="0.48" stop-color="#FA3964"/><stop offset="1" stop-color="#DB0B3D"/></linearGradient>
+            <linearGradient id="g6" x1="406" y1="246" x2="486" y2="516" gradientUnits="userSpaceOnUse"><stop stop-color="#F42C59"/><stop offset="1" stop-color="#E91647"/></linearGradient>
+            <linearGradient id="g7" x1="-194" y1="176" x2="-194" y2="626" gradientUnits="userSpaceOnUse"><stop stop-color="#E01043"/><stop offset="0.55" stop-color="#D90A3B"/><stop offset="1" stop-color="#C5012C"/></linearGradient>
+          </defs>
+        </svg>
+        <span class="brand-meta">com.projectzero.avi</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button type="button" class="lang-btn" id="btn-ru" onclick="setLang('ru')">Русский</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ENGLISH -->
+      <article id="lang-en" class="lang-section active" lang="en">
+        <span class="badge">Local-only · Zero telemetry</span>
+        <h1>Privacy Policy</h1>
+
+        <div class="meta-card">
+          <div><strong>Application:</strong> Avi (<code>com.projectzero.avi</code>)</div>
+          <div><strong>Effective Date:</strong> November 29, 2026</div>
+          <div><strong>Repository:</strong> <a href="https://github.com/Avi-Proxy/Avi" target="_blank" rel="noopener">github.com/Avi-Proxy/Avi</a></div>
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>
+          Avi is a user-configured VPN and proxy client for Android powered by Xray-core. Your privacy is a core design principle of the app:
+          <strong>Avi does not require an account, does not collect personal data, and does not transmit telemetry, analytics, or crash reports to the developer or any third party.</strong>
+        </p>
+        <p>All server profiles, subscriptions, routing rules, and preferences remain strictly on your device.</p>
+
+        <h2>2. Data Collection &amp; Sharing</h2>
+        <ul>
+          <li><strong>No Personal Data Collected:</strong> Avi does not collect your name, email address, phone number, location, contacts, or browsing history.</li>
+          <li><strong>No Analytics or Ads:</strong> Avi contains no advertising SDKs, no third-party tracking libraries, and no analytics or crash-reporting services.</li>
+          <li><strong>No Cloud Backups:</strong> Android cloud backup and device-to-device data extraction are explicitly disabled (<code>allowBackup="false"</code>), ensuring your local configurations and databases are not automatically uploaded to external cloud storage.</li>
+        </ul>
+
+        <h2>3. Use of Android <code>VpnService</code></h2>
+        <p>
+          Avi uses the Android <code>VpnService</code> API as its core functionality to create a device-level encrypted network tunnel (via Xray-core) and route network traffic to proxy/VPN endpoints
+          <strong>explicitly added and configured by the user</strong>.
+        </p>
+        <ul>
+          <li>Avi does <strong>not</strong> bundle built-in VPN servers.</li>
+          <li>Avi does <strong>not</strong> inspect, log, store, sell, or monetize your network traffic, nor does it manipulate traffic for advertising purposes.</li>
+          <li>All traffic between your device and your configured endpoint is encrypted according to the protocol you configure (such as TLS, Reality, or AEAD).</li>
+          <li>Because you connect to third-party or self-hosted servers of your own choosing, any data handled by those servers is governed by the privacy policy of your chosen server or subscription provider.</li>
+        </ul>
+
+        <h2>4. Permissions Explained</h2>
+        <ul>
+          <li><strong>Installed Applications (<code>QUERY_ALL_PACKAGES</code>):</strong> Used strictly on-device to display your installed applications inside the <strong>Per-App Split Tunneling</strong> picker so you can choose which apps use or bypass the VPN tunnel. Your list of installed apps is never stored externally or transmitted off your device.</li>
+          <li><strong>Camera (<code>CAMERA</code>):</strong> Used solely on-device to scan QR codes containing proxy links or subscription URLs. No images or video frames are saved or transmitted.</li>
+          <li><strong>Network &amp; Internet (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used to connect to your configured proxy servers, check server latency (ping), and download user-configured HTTPS subscriptions or routing geodata files (<code>geosite.dat</code>, <code>geoip.dat</code>).</li>
+          <li><strong>Notifications &amp; Foreground Service (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>):</strong> Used to display the active VPN connection status notification required by Android.</li>
+        </ul>
+
+        <h2>5. Optional Subscription Device Headers (<code>x-hwid</code>)</h2>
+        <p>
+          When fetching or refreshing a user-added HTTPS subscription URL, Avi offers an <strong>optional</strong> setting to send a scoped, cryptographically hashed device identifier (<code>x-hwid</code>, derived via HMAC from Android ID and scoped to that specific subscription origin) along with basic OS version and device model headers.
+        </p>
+        <ul>
+          <li>This option is <strong>disabled by default</strong>.</li>
+          <li>It is sent <strong>only</strong> if you explicitly enable it in settings, and <strong>only</strong> over HTTPS to the subscription server you configured (never to the developer or third-party networks).</li>
+        </ul>
+
+        <h2>6. Local Storage &amp; Data Deletion</h2>
+        <p>
+          All profiles, subscription links, routing rules, and local diagnostic logs are stored exclusively on your device (with sensitive local configuration data encrypted on-device). You can delete individual profiles or subscriptions inside the app at any time, or permanently erase all app data by clearing Avi's app storage in Android Settings or uninstalling the app.
+        </p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Avi is not directed to children under the age of 13 and does not knowingly collect any personal information from children or adults.
+        </p>
+
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect changes in the app or applicable policies. Any updates will be published on this page with a revised effective date.
+        </p>
+
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or Avi's privacy practices, please open an issue on
+          <a href="https://github.com/Avi-Proxy/Avi/issues" target="_blank" rel="noopener">GitHub</a>
+          or contact us via email: <a href="mailto:s.o.v.a@hs2ys.ru">s.o.v.a@hs2ys.ru</a>.
+        </p>
+      </article>
+
+      <!-- RUSSIAN -->
+      <article id="lang-ru" class="lang-section" lang="ru">
+        <span class="badge">Только локально · Без телеметрии</span>
+        <h1>Политика конфиденциальности</h1>
+
+        <div class="meta-card">
+          <div><strong>Приложение:</strong> Avi (<code>com.projectzero.avi</code>)</div>
+          <div><strong>Дата вступления в силу:</strong> 29 ноября 2026 г.</div>
+          <div><strong>Репозиторий:</strong> <a href="https://github.com/Avi-Proxy/Avi" target="_blank" rel="noopener">github.com/Avi-Proxy/Avi</a></div>
+        </div>
+
+        <h2>1. Общие положения</h2>
+        <p>
+          Avi — это клиент VPN и прокси для Android на базе Xray-core, настраиваемый пользователем. Конфиденциальность — базовый принцип приложения:
+          <strong>Avi не требует регистрации, не собирает персональные данные и не отправляет аналитику, телеметрию или отчёты о сбоях разработчику или третьим лицам.</strong>
+        </p>
+        <p>Все профили, подписки, правила маршрутизации и настройки хранятся исключительно на вашем устройстве.</p>
+
+        <h2>2. Сбор и передача данных</h2>
+        <ul>
+          <li><strong>Отсутствие сбора персональных данных:</strong> Avi не собирает ваше имя, адрес электронной почты, номер телефона, геолокацию, контакты или историю посещений.</li>
+          <li><strong>Нет рекламы и аналитики:</strong> В приложении отсутствуют рекламные SDK, сторонние трекеры, сервисы аналитики и автоматической отправки краш-логов.</li>
+          <li><strong>Отключено облачное резервное копирование:</strong> Системное резервное копирование и извлечение данных Android отключены (<code>allowBackup="false"</code>), поэтому локальные базы данных и конфигурации не выгружаются автоматически в облачные хранилища.</li>
+        </ul>
+
+        <h2>3. Использование Android <code>VpnService</code></h2>
+        <p>
+          Avi использует системный API Android <code>VpnService</code> в качестве основной функции приложения для создания зашифрованного сетевого туннеля на уровне устройства (через Xray-core) и маршрутизации трафика к прокси-/VPN-серверам,
+          <strong>которые пользователь добавляет и настраивает самостоятельно</strong>.
+        </p>
+        <ul>
+          <li>Avi <strong>не содержит</strong> встроенных VPN-серверов.</li>
+          <li>Avi <strong>не анализирует, не логирует, не хранит, не продаёт и не монетизирует</strong> сетевой трафик пользователя, а также не внедряет рекламу.</li>
+          <li>Весь трафик между устройством и указанным вами сервером шифруется в соответствии с выбранным протоколом (например, TLS, Reality, AEAD).</li>
+          <li>Поскольку вы подключаетесь к сторонним или собственным серверам по вашему выбору, обработка трафика на стороне этих серверов регулируется политикой конфиденциальности вашего провайдера.</li>
+        </ul>
+
+        <h2>4. Используемые разрешения</h2>
+        <ul>
+          <li><strong>Список установленных приложений (<code>QUERY_ALL_PACKAGES</code>):</strong> Используется исключительно локально на устройстве для отображения списка приложений в разделе <strong>раздельного туннелирования (Split Tunneling)</strong>, чтобы вы могли выбрать, какие приложения работают через VPN, а какие — напрямую. Список приложений никогда не передаётся за пределы устройства.</li>
+          <li><strong>Камера (<code>CAMERA</code>):</strong> Используется только локально для сканирования QR-кодов с конфигурациями или ссылками подписок. Фотографии и видео не сохраняются и не передаются.</li>
+          <li><strong>Интернет и состояние сети (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Используются для подключения к добавленным серверам, измерения задержки (ping) и загрузки добавленных пользователем HTTPS-подписок или файлов маршрутизации (<code>geosite.dat</code>, <code>geoip.dat</code>).</li>
+          <li><strong>Уведомления и фоновый сервис (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>):</strong> Используются для отображения постоянного уведомления о статусе VPN-подключения, как того требует Android.</li>
+        </ul>
+
+        <h2>5. Опциональная передача идентификатора устройства (<code>x-hwid</code>)</h2>
+        <p>
+          При загрузке или обновлении добавленной пользователем HTTPS-подписки в Avi предусмотрена <strong>опциональная</strong> настройка отправки криптографически хешированного идентификатора устройства (<code>x-hwid</code>, вычисляемого через HMAC на основе Android ID отдельно для конкретного домена подписки), а также заголовков версии ОС и модели устройства.
+        </p>
+        <ul>
+          <li>По умолчанию эта опция <strong>выключена</strong>.</li>
+          <li>Данные отправляются <strong>только</strong> если пользователь сам включит эту настройку, и <strong>только</strong> по HTTPS на указанный пользователем сервер подписки (никогда — разработчику или сторонним сетям).</li>
+        </ul>
+
+        <h2>6. Локальное хранение и удаление данных</h2>
+        <p>
+          Все профили, ссылки подписок, правила маршрутизации и локальные диагностические журналы хранятся только на вашем устройстве (чувствительные локальные данные дополнительно шифруются). Вы можете в любой момент удалить отдельные подписки и профили внутри приложения либо полностью удалить все данные через очистку хранилища приложения в настройках Android или удаление Avi.
+        </p>
+
+        <h2>7. Конфиденциальность детей</h2>
+        <p>
+          Приложение Avi не предназначено для детей младше 13 лет и не осуществляет намеренный сбор персональных данных детей или взрослых.
+        </p>
+
+        <h2>8. Изменения в Политике конфиденциальности</h2>
+        <p>
+          Мы можем периодически обновлять настоящую Политику конфиденциальности при изменении функциональности приложения или требований платформ. Актуальная версия всегда публикуется на этой странице с указанием даты обновления.
+        </p>
+
+        <h2>9. Контакты</h2>
+        <p>
+          Если у вас есть вопросы по поводу настоящей Политики конфиденциальности, вы можете создать обращение на
+          <a href="https://github.com/Avi-Proxy/Avi/issues" target="_blank" rel="noopener">GitHub</a>
+          или написать на email: <a href="mailto:s.o.v.a@hs2ys.ru">s.o.v.a@hs2ys.ru</a>.
+        </p>
+      </article>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Avi</span>
+      <span><a href="https://github.com/Avi-Proxy/Avi" target="_blank" rel="noopener">GitHub</a></span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isRu = lang === 'ru';
+      document.getElementById('lang-en').classList.toggle('active', !isRu);
+      document.getElementById('lang-ru').classList.toggle('active', isRu);
+      document.getElementById('btn-en').classList.toggle('active', !isRu);
+      document.getElementById('btn-ru').classList.toggle('active', isRu);
+      document.documentElement.lang = isRu ? 'ru' : 'en';
+      document.title = isRu ? 'Политика конфиденциальности — Avi' : 'Privacy Policy — Avi';
+    }
+
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var queryLang = params.get('lang');
+      if (queryLang === 'ru' || window.location.hash === '#ru') {
+        setLang('ru');
+      } else if (queryLang === 'en' || window.location.hash === '#en') {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>
