@@ -2,7 +2,7 @@
 
 **Effective Date:** November 29, 2026  
 **Application:** Avi (`com.projectzero.avi`)  
-**Contact:** `support@example.com` *(replace with your real contact email before publishing)*
+**Contact:** `s.o.v.a@hs2ys.ru`
 
 ---
 
@@ -74,7 +74,7 @@ We may update this Privacy Policy from time to time to reflect changes in the ap
 ## 9. Contact Us
 
 If you have any questions about this Privacy Policy or Avi's privacy practices, please contact us at:  
-**Email:** `support@example.com` *(replace with your real contact email)*
+**Email:** `s.o.v.a@hs2ys.ru`
 
 ---
 ---
@@ -83,7 +83,7 @@ If you have any questions about this Privacy Policy or Avi's privacy practices, 
 
 **Дата вступления в силу:** 29 ноября 2026 г.  
 **Приложение:** Avi (`com.projectzero.avi`)  
-**Контакт:** `support@example.com` *(замените на ваш реальный email перед публикацией)*
+**Контакт:** `s.o.v.a@hs2ys.ru`
 
 ---
 
@@ -155,4 +155,4 @@ Avi запрашивает только те разрешения, которы�
 ## 9. Контакты
 
 Если у вас есть вопросы по поводу настоящей Политики конфиденциальности, свяжитесь с нами:  
-**Email:** `support@example.com` *(замените на ваш реальный email)*
+**Email:** `s.o.v.a@hs2ys.ru`
